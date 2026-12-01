@@ -1,0 +1,36 @@
+name: Build WinMcpGuardian
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install build deps
+        run: pip install pyinstaller pystray pillow
+
+      - name: Download frpc 0.65.0 (official frp release, windows_amd64)
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/fatedier/frp/releases/download/v0.65.0/frp_0.65.0_windows_amd64.zip" -OutFile frp.zip
+          Expand-Archive -Path frp.zip -DestinationPath frp_extract
+          Copy-Item "frp_extract/frp_0.65.0_windows_amd64/frpc.exe" -Destination "frpc.exe"
+          Get-Item frpc.exe | Select-Object Name, Length
+
+      - name: Build single-file exe with PyInstaller
+        run: pyinstaller --onefile --windowed --name WinMcpGuardian --add-binary "frpc.exe;." guardian.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WinMcpGuardian
+          path: dist/WinMcpGuardian.exe
