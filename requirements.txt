@@ -1,1 +1,4 @@
-IyDku4XmnoTlu7rmnJ/kvp3otZbvvIhHaXRIdWIgQWN0aW9ucyDph4wgcGlwIOWuieijhe+8ie+8m+euoeWutui/kOihjOaXtuWPqueUqCBQeXRob24g5qCH5YeG5bqTICsg5LiL5YiXIEdVSSDkvp3otZbmiZPljIXov5sgZXhlCnB5aW5zdGFsbGVyCnB5c3RyYXkKcGlsbG93Cg==
+# 仅构建期依赖（GitHub Actions 里 pip 安装）；管家运行时只用 Python 标准库 + 下列 GUI 依赖打包进 exe
+pyinstaller
+pystray
+pillow
