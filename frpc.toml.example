@@ -1,1 +1,18 @@
-IyBmcnBjLnRvbWwg5qC35L6L77yI5Y2g5L2N6K+05piO55SoIOKAlOKAlCDnrqHlrrbkuI3kvJror7vov5nkuKrmlofku7bvvIzkuZ/kuI3kvJrnlJ/miJDnnJ/lrp7phY3nva7vvIkKIwojIOeuoeWutui/kOihjOaXtuivu+eahOaYr+eUteiEkeS4iueOsOaIkOeahOecn+WunumFjee9ru+8mgojICAgJVVTRVJQUk9GSUxFJVwud2luZG93cy1tY3Bcd2lubWNwLWZycGNcZnJwYy50b21sCiMg55yf5a6e6YWN572u5ZCrIFRYIGZycHMg5Zyw5Z2A44CB5Luk54mM562J5pWP5oSf5L+h5oGv77yM57ud5LiN5o+Q5Lqk5Yiw5pys5LuT5bqT44CCCiMKIyDnu5PmnoTnpLrmhI/vvIjlgLzlhajkuLrljaDkvY3nrKbvvInvvJoKIwojIHNlcnZlckFkZHIgPSAiPFRYIOacjeWKoeWZqOWcsOWdgD4iCiMgc2VydmVyUG9ydCA9IDcwMDAKIyBhdXRoLnRva2VuID0gIjzku6TniYw+IgojCiMgW1twcm94aWVzXV0KIyBuYW1lID0gIndpbm1jcCIKIyB0eXBlID0gInRjcCIKIyBsb2NhbElQID0gIjEyNy4wLjAuMSIKIyBsb2NhbFBvcnQgPSA4MDAwCiMgcmVtb3RlUG9ydCA9IDE4MTAwCg==
+# frpc.toml 样例（占位说明用 —— 管家不会读这个文件，也不会生成真实配置）
+#
+# 管家运行时读的是电脑上现成的真实配置：
+#   %USERPROFILE%\.windows-mcp\winmcp-frpc\frpc.toml
+# 真实配置含 TX frps 地址、令牌等敏感信息，绝不提交到本仓库。
+#
+# 结构示意（值全为占位符）：
+#
+# serverAddr = "<TX 服务器地址>"
+# serverPort = 7000
+# auth.token = "<令牌>"
+#
+# [[proxies]]
+# name = "winmcp"
+# type = "tcp"
+# localIP = "127.0.0.1"
+# localPort = 8000
+# remotePort = 18100
