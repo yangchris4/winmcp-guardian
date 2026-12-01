@@ -1,1 +1,66 @@
-IyBERVNJR04g4oCU4oCUIFdpbk1jcEd1YXJkaWFuIOaetuaehOS4juWPluiIjQoKIyMg6IOM5pmvCgoyMDI2LTEyLTAxIOaVhemanOWkjeebmO+8muWutumHjOeUteiEkeW8uuWItumHjeWQr+WQju+8jFdpbmRvd3MtTUNQIOmAmumBk+WPquWcqOesrOS4gOasoei/nuaOpeaIkOWKn+OAgQrpmo/lkI7mj6HmiYvlsaHmlq3jgILkurrlt6XmjpLmn6Xpk77ot6/lvojplb/vvIjorqHliJLku7vliqHjgIFmcnBjIOeql+WPo+OAgVRYIGZycHPjgIFuZ2lueCDpgJDlsYLpqozvvInvvIwK5pyA5ZCO5oqKIGZycCDkuI4gTUNQIOacjeWKoeWQjuWPsOWFqOWFs+W5suWHgOOAgeWGjeWQhOWPquW8gOS4gOS7veaJjeaBouWkjeOAguiAgeWkp+aLjeadv++8muS7v+aIquWbvuWQpwpqaWV0dWJhIOeahOi3r+e6v++8iEdpdEh1YiDnp4HmnInku5PlupMgKyBBY3Rpb25zIOaJk+WNleaWh+S7tiBleGXvvInvvIzmiorkuKTkuKrlkI7lj7DmlLbov5vkuIDkuKoK5bimIEdVSSDnmoTnrqHlrrbvvIzlubbmiorlvZPlpKnouKnnmoTlnZHlgZrmiJDpmLLmjILorr7orqHjgIIKCiMjIOaetuaehO+8iHYx77yM5bey5a6a77yJCgotIOeuoeWutuacrOS9k++8mlB5dGhvbiArIHRraW50ZXLvvIxQeUluc3RhbGxlciBgLS1vbmVmaWxlIC0td2luZG93ZWRgIOaJk+WNleaWh+S7tiBleGXjgIIKLSBmcnBj77yaKirnnJ/miZPljIUqKuOAgkFjdGlvbnMg5p6E5bu65pe25LiL6L29IGZycCDlrpjmlrkgdjAuNjUuMCB3aW5kb3dzX2FtZDY0IOeahAogIGZycGMuZXhl77yMYC0tYWRkLWJpbmFyeWAg5bim5YWl77yb6L+Q6KGM5pe26YeK5pS+5YiwIGAlTE9DQUxBUFBEQVRBJVxXaW5NY3BHdWFyZGlhblxmcnBjXGAKICDlho3ku6UgYC1jIDznjrDmiJAgZnJwYy50b21sPmAg5ZCv5Yqo77yIZnJwYyDlv4XpobvluKYgLWPvvIzlj4zlh7sgZXhlIOaXoOaViOKAlOKAlOi/meS5n+aYr+aXpwogIOaWueahiOmHjOS6uuW3peWQr+WKqOWuueaYk+e/u+i9pueahOeCue+8ieOAggotIE1DUCDmnI3liqHvvJoqKnYxIOS4jeaJk+WMhSoq44CC55S16ISR5LiK5bey5pyJIHV2IHRvb2wg5a6J6KOF55qEIHdpbmRvd3MtbWNwIOS4lOmqjOivgeWPr+eUqO+8jAogIOeuoeWutuebtOaOpeeUqOeOsOaIkOWRveS7pOaLiei1t++8mgogIGAlQVBQREFUQSVcdXZcdG9vbHNcd2luZG93cy1tY3BcU2NyaXB0c1xweXRob24uZXhlIC1tIHdpbmRvd3NfbWNwIHNlcnZlCiAgLS10cmFuc3BvcnQgc3RyZWFtYWJsZS1odHRwIC0taG9zdCAxMjcuMC4wLjEgLS1wb3J0IDgwMDBgCiAg5om+5LiN5Yiw6K+lIHB5dGhvbiDml7blm57pgIAgYHV2eCB3aW5kb3dzLW1jcCBzZXJ2ZSDigKZg77yM5YaN5LiN6KGM57qi5a2X5oql6ZSZ5YaZ5pel5b+X44CCCiAg5Y+W6IiN77ya5pyN5Yqh5pys5L2T5L6d6LWW6YeN77yIRmFzdE1DUCDnrYnvvInvvIzmiZPljIXkvZPnp6/kuI7ouKnlnZHmiJDmnKzpq5jvvJvnjrDmiJDnjq/looPlt7Lpqozor4HvvIwKICB2MSDlhYjmiZjnrqHov5vnqIvnlJ/lkb3lkajmnJ/vvIzmiZPljIXmnI3liqHmnKzkvZPnlZnkvZwgdjIg6YCJ6aG544CCCi0g6YWN572u77yaKirlj6ror7vnjrDmiJDnmoQqKuOAgmZycGMg55SoIGAlVVNFUlBST0ZJTEUlXC53aW5kb3dzLW1jcFx3aW5tY3AtZnJwY1xmcnBjLnRvbWxg77ybCiAgTUNQIOeahCBgY29uZmlnLnRvbWxgIOeUseacjeWKoeiHquW3seivu++8jOeuoeWutuS4jeeisOOAguS7k+W6k+WPquaUviBgZnJwYy50b21sLmV4YW1wbGVgCiAg5Y2g5L2N5qC35L6L44CC5Lu75L2V5a+G6ZKlL+S7pOeJjOe7neS4jei/m+S7k+W6k+OAgeS4jei/m+aXpeW/l+OAgeS4jei/m+iviuaWreWMhe+8iOiviuaWreWMheWPquacieeKtuaAgeaRmOimge+8ieOAggoKIyMg54q25oCB5py65LiO5o6i5rS7CgotIOe7hOS7tueKtuaAge+8mnN0b3BwZWQgLyBzdGFydGluZyAvIHJ1bm5pbmcgLyBmYWlsZWTvvIznlYzpnaLnga/oibLngbAv6buEL+e7vy/nuqLjgIIKLSBNQ1Ag5o6i5rS777ya5q+PIDMwIOenkiBgR0VUIGh0dHA6Ly8xMjcuMC4wLjE6ODAwMC9tY3Bg77yM5peg5Yet5o2u5ou/5YiwIDQwMSDkuZ/nrpfmtLsKICDvvIjmnI3liqHmnInlk43lupTljbPmtLvvvInvvJvov57mjqXlpLHotKUv6LaF5pe2566X5q2744CC6L+b56iL5ZCM5pe26KaB5Zyo44CCCiAg4oCU4oCU5L6d5o2u77ya5b2T5aSp5pWF6Zqc5q2j5piv44CM6L+b56iL5rS7552A44CB5pyN5Yqh5LiN562U44CN77yM5Y+q55yL6L+b56iL5Lya5ryP5qOA44CCCi0gZnJwYyDmjqLmtLvvvJrov5vnqIvlnKggKyBzdGRvdXQg5Ye6546w6L+HIGBzdGFydCBwcm94eSBzdWNjZXNzYCArIOi/keacn+aXoAogIGBsb2dpbiB0byBzZXJ2ZXIgZmFpbGVkYOOAgmZycGMg5peg5pys5Zyw566h55CG5Y+j6YWN572u5pe277yM5pel5b+X5piv5pyA5Y+v6Z2g55qE5L+h5Y+35rqQ44CCCi0g5Lu75LiA57uE5Lu26L+e5aSxIDMg5qyhIOKGkiDlj6rph43lkK/or6Xnu4Tku7bvvIjkuI3ov57ntK/lj6bkuIDkuKrvvInjgIIKLSDpmLLnlq/ovazvvJrph43lkK/ml7bpl7TmiLPmu5Hliqjnqpflj6PvvIw1IOWIhumSn+WGhea7oSA1IOasoeWBnOaJi+S6rue6oueBr+OAggoKIyMg5ZCv5YGc6aG65bqPCgotIOWFqOW8gO+8mua4hemHjueUn+i/m+eoiyDihpIg6LW35pyN5YqhIOKGkiDova7or6IgODAwMCDnm5HlkKzvvIjkuIrpmZAgNjBz77yJ4oaSIOi1tyBmcnBjIOKGkgogIOetiSBgc3RhcnQgcHJveHkgc3VjY2Vzc2DvvIjkuIrpmZAgNDVz77yJ4oaSIOe7v+eBr+OAggotIOS4gOmUrumHjeWQr++8muWFiOWBnCBmcnBj44CB5YaN5YGc5pyN5Yqh44CB5YaN5riF5q6L55WZ77yI56Gu6K6kIDgwMDAg56m65LqG77yJ77yM54S25ZCO6LWw5YWo5byA5rWB56iL44CCCi0g5p2A6L+b56iL5Y+j5b6E77yaZnJwYyDmjInov5vnqIvlkI3mnYDvvJs4MDAwIOWNoOeUqOiAheWFiOafpSBQSUQgKyDov5vnqIvlkI3vvIznoa7orqTkuLogcHl0aG9uCiAg5omN5p2A44CCKirnu53kuI0gYmxhbmtldCBraWxsIHB5dGhvbioq77yI55S16ISR5LiK6L+Y5pyJ5b2V5Yi2562J5YW25LuWIHB5dGhvbiDnqIvluo/vvInjgIIKCiMjIOWNleWunuS+i+S4juiHquWQrwoKLSDnrqHlrrbljZXlrp7kvovvvJpXaW5kb3dzIOWRveWQjSBtdXRleCBgR2xvYmFsXFdpbk1jcEd1YXJkaWFuU2luZ2xlSW5zdGFuY2Vg77yMCiAg5bey5Zyo6LeR5YiZ5by556qX5o+Q56S65bm26YCA5Ye65paw5a6e5L6L44CCCi0g5byA5py66Ieq5ZCv77yaSEtDVSBgU29mdHdhcmVcTWljcm9zb2Z0XFdpbmRvd3NcQ3VycmVudFZlcnNpb25cUnVuXFdpbk1jcEd1YXJkaWFuYAogIOaMh+WQkSBleGUg5pys5L2T77yb55m75b2V6Ieq5ZCv5ZCO6Ieq5Yqo5ouJ6b2Q5Lik5Liq5ZCO5Y+w44CC5pu/5Luj5pen6K6h5YiS5Lu75YqhICsgVkJTIOiHquWQr+OAggoKIyMg5pel5b+X5LiO6K+K5patCgotIOeuoeWutuaXpeW/l++8mmAlTE9DQUxBUFBEQVRBJVxXaW5NY3BHdWFyZGlhblxsb2dzXGd1YXJkaWFuLmxvZ2DvvIgxTUIg5rua5Yqo77yM55WZIDUg5Lu977yJ44CCCi0g57uE5Lu25pel5b+X77yabWNwLmxvZyAvIGZycGMubG9nIOWQjOebruW9le+8jOWtkOi/m+eoiyBzdGRvdXQvc3RkZXJyIOWFqOmHj+aOpeeuoQogIO+8iEdVSSDml6Xlv5fmoYblj6rmmL7npLrvvIzmlofku7bnlZnlhajph4/vvInjgIIKLSDlr7zlh7ror4rmlq3vvJrmoYzpnaIgemlwID0gc3RhdHVzLmpzb27vvIjnirbmgIHmkZjopoHvvIzml6DmlY/mhJ/kv6Hmga/vvIkrIGxvZ3Mg5YWo55uu5b2V44CCCgojIyDmnKrlgZogLyDlt7Lnn6XovrnnlYwKCi0gR1VJIOaXoOazleWcqOW8gOWPkeacuu+8iExpbnV477yJ5a6e6LeR77yM55WM6Z2i5LiO5omY55uY6KGM5Li65b6FIFdpbmRvd3Mg55yf5py66aaW6LeR6aqM6K+B44CCCi0gTUNQIOacjeWKoeacrOS9k+aJk+WMheOAgWZycGMg566h55CG5Y+j77yIYWRtaW5Qb3J077yJ5o6i5rS755WZIHYy44CCCi0g566h5a626YCA5Ye65pe25Lya5LiA5bm25YGc5o6J5Lik5Liq5ZCO5Y+w77yI5omY55uY44CM6YCA5Ye644CN5Y2z5YWo5YGc77yJ77yb5YWz56qX5Y+j5Y+q5piv57yp5omY55uY77yM5LiN5YGc5ZCO5Y+w44CCCg==
+# DESIGN —— WinMcpGuardian 架构与取舍
+
+## 背景
+
+2026-12-01 故障复盘：家里电脑强制重启后，Windows-MCP 通道只在第一次连接成功、
+随后握手屡断。人工排查链路很长（计划任务、frpc 窗口、TX frps、nginx 逐层验），
+最后把 frp 与 MCP 服务后台全关干净、再各只开一份才恢复。老大拍板：仿截图吧
+jietuba 的路线（GitHub 私有仓库 + Actions 打单文件 exe），把两个后台收进一个
+带 GUI 的管家，并把当天踩的坑做成防挂设计。
+
+## 架构（v1，已定）
+
+- 管家本体：Python + tkinter，PyInstaller `--onefile --windowed` 打单文件 exe。
+- frpc：**真打包**。Actions 构建时下载 frp 官方 v0.65.0 windows_amd64 的
+  frpc.exe，`--add-binary` 带入；运行时释放到 `%LOCALAPPDATA%\WinMcpGuardian\frpc\`
+  再以 `-c <现成 frpc.toml>` 启动（frpc 必须带 -c，双击 exe 无效——这也是旧
+  方案里人工启动容易翻车的点）。
+- MCP 服务：**v1 不打包**。电脑上已有 uv tool 安装的 windows-mcp 且验证可用，
+  管家直接用现成命令拉起：
+  `%APPDATA%\uv\tools\windows-mcp\Scripts\python.exe -m windows_mcp serve
+  --transport streamable-http --host 127.0.0.1 --port 8000`
+  找不到该 python 时回退 `uvx windows-mcp serve …`，再不行红字报错写日志。
+  取舍：服务本体依赖重（FastMCP 等），打包体积与踩坑成本高；现成环境已验证，
+  v1 先托管进程生命周期，打包服务本体留作 v2 选项。
+- 配置：**只读现成的**。frpc 用 `%USERPROFILE%\.windows-mcp\winmcp-frpc\frpc.toml`；
+  MCP 的 `config.toml` 由服务自己读，管家不碰。仓库只放 `frpc.toml.example`
+  占位样例。任何密钥/令牌绝不进仓库、不进日志、不进诊断包（诊断包只有状态摘要）。
+
+## 状态机与探活
+
+- 组件状态：stopped / starting / running / failed，界面灯色灰/黄/绿/红。
+- MCP 探活：每 30 秒 `GET http://127.0.0.1:8000/mcp`，无凭据拿到 401 也算活
+  （服务有响应即活）；连接失败/超时算死。进程同时要在。
+  ——依据：当天故障正是「进程活着、服务不答」，只看进程会漏检。
+- frpc 探活：进程在 + stdout 出现过 `start proxy success` + 近期无
+  `login to server failed`。frpc 无本地管理口配置时，日志是最可靠的信号源。
+- 任一组件连失 3 次 → 只重启该组件（不连累另一个）。
+- 防疯转：重启时间戳滑动窗口，5 分钟内满 5 次停手亮红灯。
+
+## 启停顺序
+
+- 全开：清野生进程 → 起服务 → 轮询 8000 监听（上限 60s）→ 起 frpc →
+  等 `start proxy success`（上限 45s）→ 绿灯。
+- 一键重启：先停 frpc、再停服务、再清残留（确认 8000 空了），然后走全开流程。
+- 杀进程口径：frpc 按进程名杀；8000 占用者先查 PID + 进程名，确认为 python
+  才杀。**绝不 blanket kill python**（电脑上还有录制等其他 python 程序）。
+
+## 单实例与自启
+
+- 管家单实例：Windows 命名 mutex `Global\WinMcpGuardianSingleInstance`，
+  已在跑则弹窗提示并退出新实例。
+- 开机自启：HKCU `Software\Microsoft\Windows\CurrentVersion\Run\WinMcpGuardian`
+  指向 exe 本体；登录自启后自动拉齐两个后台。替代旧计划任务 + VBS 自启。
+
+## 日志与诊断
+
+- 管家日志：`%LOCALAPPDATA%\WinMcpGuardian\logs\guardian.log`（1MB 滚动，留 5 份）。
+- 组件日志：mcp.log / frpc.log 同目录，子进程 stdout/stderr 全量接管
+  （GUI 日志框只显示，文件留全量）。
+- 导出诊断：桌面 zip = status.json（状态摘要，无敏感信息）+ logs 全目录。
+
+## 未做 / 已知边界
+
+- GUI 无法在开发机（Linux）实跑，界面与托盘行为待 Windows 真机首跑验证。
+- MCP 服务本体打包、frpc 管理口（adminPort）探活留 v2。
+- 管家退出时会一并停掉两个后台（托盘「退出」即全停）；关窗口只是缩托盘，不停后台。
