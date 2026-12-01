@@ -1,1 +1,10 @@
-IyDnu53kuI3ov5vku5PlupPvvJrnnJ/lrp7phY3nva7kuI7lr4bpkqUKZnJwYy50b21sCmNvbmZpZy50b21sCioubG9nCiMg5p6E5bu65Lqn54mpCmZycGMuZXhlCmJ1aWxkLwpkaXN0LwoqLnNwZWMKX19weWNhY2hlX18vCg==
+# 绝不进仓库：真实配置与密钥
+frpc.toml
+config.toml
+*.log
+# 构建产物
+frpc.exe
+build/
+dist/
+*.spec
+__pycache__/
